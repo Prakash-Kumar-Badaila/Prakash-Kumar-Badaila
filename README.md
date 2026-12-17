@@ -40,10 +40,10 @@ Portfolio:https://porfolio-lemon-gamma.vercel.app/
 <img src="https://skillicons.dev/icons?i=python,js,c,html,css,react,tailwind,fastapi,git,github,vscode" />
 </p>
 
-## 🧠 Machine Learning
+| Project | Description | Tech | Code | Demo |
+|---------|-------------|------|------|------|
+| TODO PROJECT | this is simple begineer freindly todo application | html,css,js,node,express,sq | | C |
 
-
----
 # 🚀 Deep Learning Project
 
 | Project | Description | Tech | Code | Demo |
